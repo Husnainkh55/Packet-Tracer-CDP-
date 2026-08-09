@@ -9,9 +9,9 @@
 <br> Take 4 Routers (A,B,C,D) And perform basic Configuration (IP addresses and hostname (encapsulation HDLC) of each one with password). <br>
 <br> VERIFY S0, S1 (enc should be same) (up,up OR Down, Down) <br>
 <br> THEN PING (ip address) <br>
-<br> Telnet/SSH <br>
+<br> **Telnet/SSH** <br>
 <br> line vty 0 4 <br>
-<br> password Cisco <br>
+ password Cisco
 <br> login <br>
 
 <br> show cdp nei details <br> 
