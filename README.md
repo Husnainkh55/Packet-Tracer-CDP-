@@ -1,6 +1,6 @@
 # Packet-Tracer-CDP-
 <br> Cisco Discovery Protocol <br>
-<br> <H1> Conditions< H1>  <br>
+<br> <H1> Conditions <br>
 <br>1- CISCO <br>
 <br>2- Directly Connected <br>
 <br>3- Software Running <br>
